@@ -1,0 +1,20 @@
+{
+  "name": "top3-tiktok-shop-skill",
+  "owner": {
+    "name": "GustavoArgati",
+    "url": "https://github.com/GustavoArgati"
+  },
+  "metadata": {
+    "description": "Skill do Claude Code para afiliados do TikTok Shop Brasil.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "top3-tiktok-shop",
+      "source": "./plugins/top3-tiktok-shop",
+      "description": "Top 3 produtos do TikTok Shop Brasil por dia + prompts de vídeo animado 2.5D/3D.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

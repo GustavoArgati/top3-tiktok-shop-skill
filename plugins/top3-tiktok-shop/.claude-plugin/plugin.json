@@ -1,0 +1,13 @@
+{
+  "name": "top3-tiktok-shop",
+  "version": "1.0.0",
+  "description": "Analisa os produtos mais vendidos do TikTok Shop Brasil (EchoTik + Claude in Chrome), escolhe os 3 melhores para afiliados e gera prompts de vídeos animados 2.5D/3D com gancho, demonstração e CTA.",
+  "author": {
+    "name": "GustavoArgati",
+    "url": "https://github.com/GustavoArgati"
+  },
+  "homepage": "https://github.com/GustavoArgati/top3-tiktok-shop-skill",
+  "repository": "https://github.com/GustavoArgati/top3-tiktok-shop-skill",
+  "license": "MIT",
+  "keywords": ["tiktok-shop", "afiliados", "echotik", "video", "skill"]
+}

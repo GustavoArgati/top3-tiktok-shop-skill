@@ -1,0 +1,9 @@
+# Saídas geradas pela skill (dados pessoais de cada usuário)
+relatorios/
+produtos/
+historico.csv
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
