@@ -1,6 +1,6 @@
 ---
 name: top3-tiktok-shop
-description: Pesquisa no EchoTik (pelo Claude in Chrome) os produtos mais vendidos do TikTok Shop Brasil, escolhe os 3 melhores para um afiliado divulgar e entrega para cada um o link e um prompt pronto para colar num chat novo do Claude, que produz um vídeo animado curto (2.5D ou 3D) com gancho engraçado, demonstração e CTA. Use quando o usuário disser "top 3 de hoje", "produtos do dia", "o que eu anuncio hoje" ou "/top3-tiktok-shop".
+description: Pesquisa no EchoTik (pelo Claude in Chrome) os produtos mais vendidos do TikTok Shop Brasil, escolhe os 3 melhores para um afiliado divulgar e entrega para cada um o link e um prompt pronto para colar num chat novo do Claude, que produz um vídeo animado curto (2.5D ou 3D) com gancho engraçado, demonstração e CTA. Sempre entrega no chat os 3 prompts de vídeo completos, com ataque engraçado no começo e CTA do carrinho laranja no fim. Use quando o usuário disser "top 3 de hoje", "produtos do dia", "o que eu anuncio hoje" ou "/top3-tiktok-shop".
 ---
 
 # Top 3 TikTok Shop do dia
@@ -11,6 +11,14 @@ Rotina diária para afiliados do TikTok Shop Brasil:
 3. Para cada produto, você entrega um **prompt de vídeo**. Ele cola esse prompt num **chat novo do Claude**, e esse chat produz um vídeo animado curto (2.5D ou 3D) mostrando o produto.
 
 Qualquer nicho serve. Seja econômico: carregue as ferramentas do Chrome numa chamada só, leia as páginas como texto e evite screenshots desnecessários.
+
+## ⚠️ Regra principal: o prompt de vídeo é obrigatório
+
+O mais importante do relatório é o **prompt de vídeo de cada produto**. Sem os 3 prompts, o relatório está **incompleto**.
+- Cada um dos 3 produtos leva o **prompt completo da seção 4**, escrito **no chat** num bloco de código, pronto para copiar e colar.
+- Não resuma o prompt, não escreva "veja o arquivo" e não deixe a criação do prompt para depois.
+- Todo prompt abre com um **ataque engraçado** a quem assiste, falando com "você", e fecha com "Clica no carrinho laranja e segue o perfil pra mais achadinhos!".
+- Siga o **exemplo preenchido** do fim da seção 4.
 
 ## 1. Pesquisar (Claude in Chrome + EchoTik)
 
@@ -83,6 +91,25 @@ ESTILO: <cores, ritmo, tipo de personagem, cenário>. Narração em português d
 Se já existir um pipeline de vídeo animado neste projeto, reaproveite-o; não recrie do zero. Antes do render final, me mostre 2 ou 3 quadros de teste. Entregue o MP4 final e uma capa.
 ````
 
+### Exemplo preenchido (siga este nível de detalhe)
+
+````
+Faça um vídeo animado curto em 3D, vertical 9:16, de 20 s, para eu postar como afiliado no TikTok Shop.
+
+PRODUTO: Cabo de carregamento 4 em 1, 240W — cabo com revestimento de silicone macio e conectores de liga de alumínio, com 4 tipos de ponta (exatamente as pontas e a cor que aparecem na foto).
+Link: https://www.tiktok.com/view/product/1737517277493036581?region=BR  |  A foto real está em: produtos/2026-12-02/1/. O produto no vídeo tem que ficar IGUAL à foto.
+O QUE ELE FAZ / PROBLEMA QUE RESOLVE: substitui vários cabos diferentes por um só; carrega celular, tablet e outros aparelhos com o mesmo cabo; cabo macio e flexível de silicone.
+
+ROTEIRO (cenas):
+1. (0–3 s) GANCHO: uma gaveta abre e EXPLODE uma montanha de cabos embolados, igual mola de desenho animado. Narração: "Você ainda tem uma gaveta cheia de cabo embolado? Sua casa tá parecendo loja de sucata." Texto na tela: "SUA GAVETA TÁ UMA VERGONHA 😂".
+2. (3–9 s) Os cabos velhos são sugados para fora da tela e o cabo desce girando em 3D com brilho, mostrando o silicone e as pontas de alumínio. Narração: "Troca tudo isso por UM cabo só." Texto: "4 EM 1 🔌".
+3. (9–16 s) O cabo troca de ponta e conecta, um de cada vez, num celular, num tablet e em outro aparelho (só pontas que existem na foto), com um ícone de raio de carregamento em cada um. Depois ele se dobra e enrola fácil. Narração: "Um cabo pra tudo, macio e que não ocupa espaço." Texto: "UM CABO PRA TUDO".
+4. (16–20 s) CTA: o cabo enrolado em destaque, girando na mesa. Narração: "Clica no carrinho laranja e segue o perfil pra mais achadinhos!" Texto: "🛒 CARRINHO LARANJA + SEGUE O PERFIL".
+
+ESTILO: 3D limpo e moderno, mesa de escritório clara, cores vivas, câmera girando suave em volta do produto, ritmo rápido. Narração em português do Brasil, voz masculina animada e bem-humorada. Música eletrônica leve. Legendas grandes e chamativas. Não mostre funções que não estão na foto ou no título do produto.
+Se já existir um pipeline de vídeo animado neste projeto, reaproveite-o; não recrie do zero. Antes do render final, me mostre 2 ou 3 quadros de teste. Entregue o MP4 final e uma capa.
+````
+
 ## 5. Entregar
 
 Salve `relatorios/AAAA-MM-DD.md` e crie as pastas `produtos/AAAA-MM-DD/1`, `/2` e `/3`. Escreva também o **relatório completo no chat**:
@@ -109,3 +136,9 @@ No fim, coloque "**Comece pelo #N**" com o motivo e os lembretes:
 - confira se o produto do vídeo é igual ao da foto.
 
 Acrescente as 3 linhas em `historico.csv` (`data,produto,link,preco,comissao,formato`). Crie o arquivo com esse cabeçalho se ele não existir.
+
+## ✅ Antes de enviar, confira
+- [ ] Os 3 produtos têm link, números, pontuação, estilo e 3 ganchos (com ⭐ no melhor).
+- [ ] **Os 3 têm o prompt de vídeo COMPLETO no chat**, cada um num bloco de código, no formato da seção 4.
+- [ ] Cada prompt abre com o ataque engraçado (zoa a situação, nunca a aparência) e fecha com o CTA do carrinho laranja.
+- [ ] Legenda e hashtags de cada um, "Comece pelo #N", relatório salvo e `historico.csv` atualizado.

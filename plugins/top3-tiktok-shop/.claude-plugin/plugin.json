@@ -1,6 +1,6 @@
 {
   "name": "top3-tiktok-shop",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Analisa os produtos mais vendidos do TikTok Shop Brasil (EchoTik + Claude in Chrome), escolhe os 3 melhores para afiliados e gera prompts de vídeos animados 2.5D/3D com gancho, demonstração e CTA.",
   "author": {
     "name": "GustavoArgati",

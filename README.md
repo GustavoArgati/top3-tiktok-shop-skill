@@ -104,6 +104,41 @@ Veja [`exemplos/relatorio-exemplo.md`](exemplos/relatorio-exemplo.md).
 
 ---
 
+## 🆘 Não saiu o prompt do vídeo?
+
+1. Confira o comando: instalada como plugin, a skill se chama `/top3-tiktok-shop:top3-tiktok-shop`.
+2. Atualize para a versão mais nova (1.1.0 ou acima), que torna o prompt de vídeo obrigatório:
+   ```
+   /plugin marketplace update top3-tiktok-shop-skill
+   ```
+   Depois reinicie o Claude Code.
+3. Se ainda assim não vier, cole este prompt manual no chat (faz a rotina inteira sem a skill):
+
+```
+Quero que você faça a minha rotina diária de afiliado do TikTok Shop Brasil. Siga tudo à risca e escreva TUDO aqui no chat.
+
+1) PESQUISA: use o Claude in Chrome (carregue as ferramentas mcp__claude-in-chrome__* numa chamada só). Se houver mais de um Chrome conectado, use switch_browser para eu escolher. Abra uma aba nova em https://echotik.live/products/leaderboard/top-sold, confira se a região é Brasil, clique em "Weekly/Semanalmente" e leia a lista com um único get_page_text. NÃO clique em filtros de categoria (o plano grátis bloqueia rápido). Se aparecer aviso de limite ou de plano pago, não clique em assinar: use o que já leu. Pegue o link de cada produto pelo href do nome (/products/<ID>) e monte https://www.tiktok.com/view/product/<ID>?region=BR. Não abra páginas do tiktok.com (dão CAPTCHA). Feche a aba no fim.
+
+2) ESCOLHA: escolha os 3 melhores do ranking. Pontue demanda (30%), se rende um vídeo animado legal mostrando o problema e a solução (30%), concorrência baixa = poucos influenciadores (15%), preço de impulso R$20–150 (15%) e comissão (10%). Descarte suplementos, remédios, promessas de saúde ou estética, réplicas, roupa íntima e nota abaixo de 4,3. Se existir historico.csv nesta pasta, não repita produtos dos últimos 7 dias.
+
+3) PARA CADA PRODUTO, ME ENTREGUE:
+- Link, nome para buscar no app, preço, vendas na semana, nota, número de influenciadores, comissão (ou "conferir no app"), nota de 0 a 10 e por que vale.
+- Estilo do vídeo: 2.5D (cômico, com personagens) ou 3D (produto girando, bom para gadget e decoração), com o motivo.
+- 3 GANCHOS DE ATAQUE ENGRAÇADO (marque o melhor com ⭐): uma frase que zoa quem está assistindo, falando com "você". Ex.: "Você dorme num lençol tão velho que ele já tem CPF", "Seu cabelo acordou mais revoltado que você na segunda-feira", "Você ainda tem uma gaveta cheia de cabo embolado? Sua casa tá parecendo loja de sucata". Zoe a situação ou o hábito, nunca humilhe a aparência da pessoa (peso, cor, idade).
+- Quais fotos baixar, para salvar em produtos/AAAA-MM-DD/<n>/.
+- UM PROMPT PRONTO, num bloco de código, para eu colar num chat novo do Claude que vai FAZER o vídeo. Esse prompt tem que ser completo e independente, neste formato:
+  "Faça um vídeo animado curto em [2.5D|3D], vertical 9:16, de 15–25 s, para eu postar como afiliado no TikTok Shop.
+  PRODUTO: <nome> — <descrição física>. Link: <link>. A foto real está em produtos/AAAA-MM-DD/<n>/; o produto no vídeo tem que ficar IGUAL à foto.
+  O QUE ELE FAZ / PROBLEMA QUE RESOLVE: <2–3 linhas>.
+  ROTEIRO: 1) (0–3 s) GANCHO: cena cômica exagerada do problema + narração com a frase de ataque + texto na tela em CAIXA ALTA. 2) e 3) cenas mostrando a solução e cada coisa que o produto faz (antes/depois, uso), com narração e texto. 4) (últimos 3–4 s) CTA: produto em destaque + narração 'Clica no carrinho laranja e segue o perfil pra mais achadinhos!' + texto '🛒 CARRINHO LARANJA + SEGUE O PERFIL'.
+  ESTILO: cores, cenário, ritmo rápido; narração em português do Brasil, voz animada e bem-humorada; música leve; legendas grandes e chamativas. Não mostre nada que o produto não faz. Se já existir um pipeline de vídeo animado no projeto, reaproveite. Mostre 2 ou 3 quadros de teste antes do render final. Entregue o MP4 e uma capa."
+- Legenda (até 150 caracteres) e 3 a 5 hashtags.
+
+4) No fim: "Comece pelo #N" e o motivo, e os lembretes: números são estimativas do EchoTik; conferir comissão no app e adicionar à vitrine; o produto do vídeo tem que ser igual ao da foto. Salve tudo também em relatorios/AAAA-MM-DD.md, crie as pastas produtos/AAAA-MM-DD/1, 2 e 3 e acrescente os 3 produtos em historico.csv (data,produto,link,preco,comissao,formato).
+```
+
+---
+
 ## ⚠️ Limitações e boas práticas
 
 - **EchoTik grátis:** dá poucas consultas por dia, e o limite renova diariamente. A skill gasta o mínimo e mostra o top 10 semanal. Se bater o limite, ela usa o que já leu.
