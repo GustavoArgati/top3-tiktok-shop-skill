@@ -22,12 +22,12 @@ ROTEIRO (cenas):
 1. (0–3 s) GANCHO: uma gaveta abre e EXPLODE uma montanha de cabos embolados, igual mola de desenho animado. Narração: "Você ainda tem uma gaveta cheia de cabo embolado? Sua casa tá parecendo loja de sucata." Texto na tela: "SUA GAVETA TÁ UMA VERGONHA 😂".
 2. (3–9 s) Os cabos velhos são sugados para fora da tela e o cabo desce girando em 3D com brilho, mostrando o silicone e as pontas de alumínio. Narração: "Troca tudo isso por UM cabo só." Texto: "4 EM 1 🔌".
 3. (9–16 s) O cabo troca de ponta e conecta, um de cada vez, num celular, num tablet e em outro aparelho (só pontas que existem na foto), com um ícone de raio de carregamento em cada um. Depois ele se dobra e enrola fácil, mostrando que é flexível. Narração: "Um cabo pra tudo, macio e que não ocupa espaço." Texto: "UM CABO PRA TUDO".
-4. (16–20 s) CTA: o cabo enrolado em destaque, girando na mesa. Narração: "Clica no carrinho laranja e segue o perfil pra mais achadinhos!" Texto: "🛒 CARRINHO LARANJA + SEGUE O PERFIL".
+4. (16–20 s) CTA: o cabo enrolado em destaque, girando na mesa. Narração: "Clica no link do produto aqui no vídeo e segue o perfil pra mais achadinhos!" Texto: "🛒 LINK DO PRODUTO AQUI + SEGUE O PERFIL".
 
 ESTILO: 3D limpo e moderno, mesa de escritório clara, cores vivas, câmera girando suave em volta do produto, ritmo rápido. Narração em português do Brasil, voz masculina animada e bem-humorada. Música eletrônica leve. Legendas grandes e chamativas. Não mostre funções que não estão na foto ou no título do produto.
 Se já existir um pipeline de vídeo animado neste projeto, reaproveite-o; não recrie do zero. Antes do render final, me mostre 2 ou 3 quadros de teste. Entregue o MP4 final e uma capa.
 ```
 
 ### Postagem
-- **Legenda:** "Joguei fora 10 cabos e fiquei com 1 😅 Link no carrinho laranja"
+- **Legenda:** "Joguei fora 10 cabos e fiquei com 1 😅 Link do produto aqui no vídeo"
 - **Hashtags:** #achadinhos #gadgets #cabo #tecnologia #tiktokshop

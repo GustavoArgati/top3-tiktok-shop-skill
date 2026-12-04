@@ -8,8 +8,9 @@ Skill do [Claude Code](https://claude.com/claude-code) para **afiliados do TikTo
    - o **link**;
    - os números (preço, vendas e nota);
    - **3 ganchos engraçados**;
-   - um **prompt pronto** para colar num chat novo do Claude e gerar um **vídeo animado curto (2.5D ou 3D)**, com gancho, demonstração do produto e o CTA "carrinho laranja + segue o perfil";
-   - a legenda e as hashtags.
+   - um **prompt pronto** para colar num chat novo do Claude e gerar um **vídeo animado curto (2.5D ou 3D)**, com gancho, demonstração do produto e o CTA "link do produto + segue o perfil", que serve no TikTok, no Shopee Vídeo e no Instagram;
+   - o **mesmo produto na Shopee**, com link de afiliado e comissão, para postar o mesmo vídeo no **Shopee Vídeo** e no **Instagram** (Reels com o produto marcado);
+   - legenda e hashtags para TikTok, Shopee e Instagram.
 
 > ⚠️ Os números vêm do EchoTik e são **estimativas**. Confira sempre a comissão real no app do TikTok antes de adicionar o produto à vitrine.
 
@@ -22,6 +23,7 @@ Skill do [Claude Code](https://claude.com/claude-code) para **afiliados do TikTo
 | **Claude Code** (CLI, app desktop ou extensão do VS Code) | Rodar a skill | https://claude.com/claude-code |
 | **Extensão Claude in Chrome** | O Claude abrir o EchoTik no seu navegador | https://claude.ai/chrome |
 | **Conta grátis no EchoTik** (logada no Chrome) | Ranking de mais vendidos do TikTok Shop | https://echotik.live |
+| **Conta no Shopee Afiliados** (logada no mesmo Chrome) | Achar o mesmo produto na Shopee e pegar o link de afiliado, para postar o vídeo no Shopee Vídeo e no Instagram | https://affiliate.shopee.com.br |
 | **Conta de afiliado no TikTok Shop** | Conferir comissão e adicionar à vitrine (pelo app) | App do TikTok → Central de criadores |
 
 ---
@@ -107,7 +109,7 @@ Veja [`exemplos/relatorio-exemplo.md`](exemplos/relatorio-exemplo.md).
 ## 🆘 Não saiu o prompt do vídeo?
 
 1. Confira o comando: instalada como plugin, a skill se chama `/top3-tiktok-shop:top3-tiktok-shop`.
-2. Atualize para a versão mais nova (1.1.0 ou acima), que torna o prompt de vídeo obrigatório:
+2. Atualize para a versão mais nova (1.2.0 ou acima), que torna o prompt de vídeo obrigatório:
    ```
    /plugin marketplace update top3-tiktok-shop-skill
    ```
@@ -130,9 +132,10 @@ Quero que você faça a minha rotina diária de afiliado do TikTok Shop Brasil. 
   "Faça um vídeo animado curto em [2.5D|3D], vertical 9:16, de 15–25 s, para eu postar como afiliado no TikTok Shop.
   PRODUTO: <nome> — <descrição física>. Link: <link>. A foto real está em produtos/AAAA-MM-DD/<n>/; o produto no vídeo tem que ficar IGUAL à foto.
   O QUE ELE FAZ / PROBLEMA QUE RESOLVE: <2–3 linhas>.
-  ROTEIRO: 1) (0–3 s) GANCHO: cena cômica exagerada do problema + narração com a frase de ataque + texto na tela em CAIXA ALTA. 2) e 3) cenas mostrando a solução e cada coisa que o produto faz (antes/depois, uso), com narração e texto. 4) (últimos 3–4 s) CTA: produto em destaque + narração 'Clica no carrinho laranja e segue o perfil pra mais achadinhos!' + texto '🛒 CARRINHO LARANJA + SEGUE O PERFIL'.
+  ROTEIRO: 1) (0–3 s) GANCHO: cena cômica exagerada do problema + narração com a frase de ataque + texto na tela em CAIXA ALTA. 2) e 3) cenas mostrando a solução e cada coisa que o produto faz (antes/depois, uso), com narração e texto. 4) (últimos 3–4 s) CTA: produto em destaque + narração 'Clica no link do produto aqui no vídeo e segue o perfil pra mais achadinhos!' + texto '🛒 LINK DO PRODUTO AQUI + SEGUE O PERFIL'.
   ESTILO: cores, cenário, ritmo rápido; narração em português do Brasil, voz animada e bem-humorada; música leve; legendas grandes e chamativas. Não mostre nada que o produto não faz. Se já existir um pipeline de vídeo animado no projeto, reaproveite. Mostre 2 ou 3 quadros de teste antes do render final. Entregue o MP4 e uma capa."
-- Legenda (até 150 caracteres) e 3 a 5 hashtags.
+- O MESMO produto na Shopee: abra https://affiliate.shopee.com.br (já estou logado), busque o produto igual (mesma foto, cor e tamanho) e me passe o link de afiliado, o preço e a comissão. Se não houver igual, diga "não achei igual na Shopee".
+- Legenda e 3 a 5 hashtags para TikTok, Shopee Vídeo e Instagram Reels (no Instagram eu marco o produto da Shopee no Reels).
 
 4) No fim: "Comece pelo #N" e o motivo, e os lembretes: números são estimativas do EchoTik; conferir comissão no app e adicionar à vitrine; o produto do vídeo tem que ser igual ao da foto. Salve tudo também em relatorios/AAAA-MM-DD.md, crie as pastas produtos/AAAA-MM-DD/1, 2 e 3 e acrescente os 3 produtos em historico.csv (data,produto,link,preco,comissao,formato).
 ```
